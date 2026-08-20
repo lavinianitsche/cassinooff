@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+    <title>Brasil sem Bets · Assine e proíba</title>
+    <!-- Font Awesome 6 (ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Skip link para acessibilidade -->
+    <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i> Brasil sem Bets
+            </div>
+            <nav aria-label="Navegação principal">
+                <a href="#assinatura" class="btn btn-outline">
+                    <i class="fas fa-pen-fancy"></i> Assinar
+                </a>
+            </nav>
+        </header>
+
+        <main id="main-content">
+            <!-- HERO -->
+            <section class="hero" aria-labelledby="hero-title">
+                <h1 id="hero-title">Assine e ajude a <br>proibir as bets no Brasil</h1>
+                <p>Por um país sem dependência, manipulação e endividamento. Sua assinatura faz a diferença.</p>
+                <a href="#assinatura" class="btn">QUERO ASSINAR</a>
+            </section>
+
+            <!-- SEÇÃO: POR QUE PROIBIR? -->
+            <section aria-labelledby="porque-title">
+                <div class="section-title">
+                    <h2 id="porque-title">Por que proibir?</h2>
+                </div>
+                <div class="card-grid">
+                    <div class="card">
+                        <i class="fas fa-brain"></i>
+                        <h3>Prejuízo à saúde mental</h3>
+                        <p>O vício em apostas provoca ansiedade, depressão e isolamento. A saúde mental não tem preço.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <h3>Endividamento das famílias</h3>
+                        <p>Milhares de brasileiros perdem economias e entram em dívidas, comprometendo o sustento de suas famílias.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-balance-scale"></i>
+                        <h3>Manipulação e corrupção</h3>
+                        <p>Esquemas de manipulação de resultados minam a credibilidade do esporte e abrem portas para a corrupção.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO: COMO AJUDAR? -->
+            <section aria-labelledby="como-title">
+                <div class="section-title">
+                    <h2 id="como-title">Como ajudar?</h2>
+                </div>
+                <div class="icon-list">
+                    <div class="icon-list-item"><i class="fas fa-share-alt"></i> Compartilhe esta página</div>
+                    <div class="icon-list-item"><i class="fas fa-pen"></i> Assine a petição</div>
+                    <div class="icon-list-item"><i class="fas fa-comments"></i> Converse com amigos e familiares</div>
+                </div>
+                <p class="text-center text-muted">Cada ação fortalece o movimento por um Brasil sem apostas.</p>
+            </section>
+
+            <!-- SEÇÃO: PRECISO DE AJUDA (acolhimento) -->
+            <section aria-labelledby="ajuda-title">
+                <div class="section-title">
+                    <h2 id="ajuda-title">Você ou alguém que você ama precisa de apoio?</h2>
+                </div>
+                <div>
+                    <p>"Você não está sozinho" · "Pedir ajuda é um ato de coragem"</p>
+                    <ul class="ajuda-lista">
+                        <li><i class="fas fa-hospital"></i> <a href="https://www.gov.br/saude/pt-br" target="_blank" rel="noopener">CAPS</a></li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:188">CVV · 188</a></li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:132">Ligue 132 – Ministério da Saúde</a></li>
+                    </ul>
+                    <button class="btn btn-secondary" id="btnAjuda" aria-label="Exibir passos para sair do vício">QUERO SAIR DO VÍCIO</button>
+                    <div id="passosVicio" style="display:none;">
+                        <ul>
+                            <li>🔒 Bloquear sites de apostas</li>
+                            <li>🧠 Procurar um psicólogo</li>
+                            <li>📱 Usar apps de controle</li>
+                            <li>👥 Participar de grupos de apoio</li>
+                        </ul>
+                        <p>Você é forte. Busque ajuda profissional.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO: ASSINE AGORA (formulário) -->
+            <section id="assinatura" aria-labelledby="assine-title">
+                <div class="section-title">
+                    <h2 id="assine-title">Assine agora</h2>
+                </div>
+                <div class="form-card">
+                    <!-- formulário -->
+                    <form id="formAssinatura" novalidate>
+                        <div class="form-group">
+                            <label for="nomeCompleto">Nome completo</label>
+                            <input type="text" id="nomeCompleto" name="nomeCompleto" placeholder="Seu nome completo" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required aria-required="true">
+                        </div>
+                        <div class="form-group check">
+                            <input type="checkbox" id="termos" name="termos" required aria-required="true">
+                            <label for="termos">Li e concordo com os termos</label>
+                        </div>
+                        <button type="submit" class="btn btn-submit" id="btnAssinar">
+                            <span class="spinner-border d-none" role="status" aria-hidden="true"></span>
+                            <span class="btn-text">QUERO ASSINAR</span>
+                        </button>
+                        <div id="formStatus" role="status" aria-live="polite"></div>
+                    </form>
+
+                    <!-- Painel de agradecimento -->
+                    <div id="thankYouPanel" class="d-none" tabindex="-1">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Obrigado, <span id="thankYouName">amigo</span>!</h3>
+                        <p>Sua assinatura fortalece o movimento Brasil sem Bets.</p>
+                        <button id="btnAssinarOutro" class="btn btn-outline">Assinar com outro nome</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- RODAPÉ -->
+        <footer>
+            <p><i class="fas fa-heart"></i> Movimento popular · Brasil sem Bets</p>
+            <p id="anoRodape"></p>
+        </footer>
+    </div>
+
+    <!-- Seus scripts -->
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/script.js"></script>
+</body>
+</html>
